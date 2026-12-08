@@ -23,7 +23,7 @@ dependencies = [
 [dependency-groups]
 dev = ["ruff>=0.17.6"]
 sentiment-analyzer = [
-    "transformers>=5.23.0",
+    "transformers>=5.26.0",
     "torch>=2.15.0",
 ]
 
